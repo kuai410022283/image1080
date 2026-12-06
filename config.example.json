@@ -1,0 +1,13 @@
+{
+  "dir": "",
+  "out": "",
+  "profile": "auto",
+  "fit": "contain",
+  "format": "png",
+  "max_mb": 5,
+  "jpeg_quality": 95,
+  "background": { "r": 0, "g": 0, "b": 0, "a": 0 },
+  "recursive": false,
+  "skip_existing": false,
+  "workers": 0
+}

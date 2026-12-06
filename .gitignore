@@ -1,0 +1,22 @@
+# 编译产物
+/image1080.exe
+*.exe
+*.test
+*.out
+*.tmp
+
+# 运行生成目录与图片
+/desktop/
+/tablet/
+/mobile/
+/1080p/
+*.png
+*.jpg
+*.jpeg
+
+# 本地配置（含个人路径/设置）
+config.json
+
+# 编辑器/系统文件
+.DS_Store
+Thumbs.db
