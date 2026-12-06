@@ -1,6 +1,25 @@
 # image1080 — Go 版批量图片按设备尺寸转换
 
+[![Build](https://github.com/kuai410022283/image1080/actions/workflows/build.yml/badge.svg)](https://github.com/kuai410022283/image1080/actions/workflows/build.yml)
+
 独立目录、无需 Python 的单文件程序。自动识别图片宽高比，按设备类型转换为指定尺寸，输出 **JPG/PNG**、单张≤5MB，分别保存到 `desktop/`、`tablet/`、`mobile/` 三个文件夹。
+
+## 下载预编译版本
+
+前往 [Releases](https://github.com/kuai410022283/image1080/releases) 下载对应平台的压缩包：
+
+| 平台 | 压缩包 | 说明 |
+|------|--------|------|
+| Windows x64 | `image1080-windows-amd64.zip` | 含 `image1080.exe` 和 `一键转换1080p.bat` |
+| Windows ARM64 | `image1080-windows-arm64.zip` | 适用于 ARM 架构 Windows |
+| Linux x64 | `image1080-linux-amd64.tar.gz` | 大多数 Linux PC/服务器 |
+| Linux ARM64 | `image1080-linux-arm64.tar.gz` | ARM64 Linux（如树莓派 64 位） |
+| macOS Intel | `image1080-darwin-amd64.tar.gz` | Intel 芯片 Mac |
+| macOS Apple Silicon | `image1080-darwin-arm64.tar.gz` | M1/M2/M3 芯片 Mac |
+
+Linux/macOS 下载后需要赋予执行权限：`chmod +x image1080-linux-amd64`，然后运行 `./image1080-linux-amd64`。
+
+每次推送 `v*` 标签会自动构建并发布 Release；日常推送会运行测试并生成可下载的构建产物（Actions 页面 Artifacts）。
 
 ## 设备规格
 
